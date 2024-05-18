@@ -1,0 +1,1 @@
+Mewujudkan Generasi Cerdas dan Unggul
